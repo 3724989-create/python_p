@@ -1,0 +1,6 @@
+# 在终端运行以下命令，将内容追加到 .gitignore 文件
+echo "py_test/.venv/" >> .gitignore
+echo "*.dll" >> .gitignore
+echo "*.exe" >> .gitignore
+echo "*.zip" >> .gitignore
+
