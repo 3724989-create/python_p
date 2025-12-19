@@ -138,7 +138,7 @@ def dynamic_crop_around_face(input_path,output_dir,padding_ratio=0.3):
     return process_and_export_image(input_path, output_dir, new_x, new_y, new_w, new_h,faces)
 
 #INPUT_FILE = os.path.join("trainning_data", "2_jin_zheng_xun", "image1.webp")        # 替换为您的输入图片名称
-INPUT_FILE='test2.jpg'
+INPUT_FILE='photo.jpg'
 OUTPUT_FOLDER = "processed_faces"
 PADDING_RATIO = 0.35             # 裁剪边距比例 (35%)
 
@@ -151,6 +151,7 @@ NAMES = {
     1: "高世早苗",
     2: "金正恩",
     3: "XQC",
+    4: "黄嘉烨",
     -1: "陌生人" # 用于模型无法识别的情况
 }
 
